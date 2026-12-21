@@ -3,7 +3,7 @@ layout: post
 title:  "Map Update: Data from May 7, 2026 now available"
 date:   2026-05-12
 author: Craig
-tags:   mapupdates
+tags:   map-updates
 cover:  "/assets/images/2026-05-12-map-update/sacramento1935.webp"
 ---
 

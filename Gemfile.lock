@@ -44,6 +44,7 @@ GEM
       logger
     faraday-net_http (3.4.0)
       net-http (>= 0.5.0)
+    ffi (1.17.0-arm64-darwin)
     ffi (1.17.0-x86_64-darwin)
     forwardable-extended (2.6.0)
     gemoji (3.0.1)
@@ -230,6 +231,8 @@ GEM
     minitest (5.25.4)
     net-http (0.6.0)
       uri
+    nokogiri (1.17.1-arm64-darwin)
+      racc (~> 1.4)
     nokogiri (1.17.1-x86_64-darwin)
       racc (~> 1.4)
     octokit (4.25.1)
@@ -267,6 +270,7 @@ GEM
     webrick (1.8.1)
 
 PLATFORMS
+  arm64-darwin-24
   x86_64-darwin-19
   x86_64-darwin-21
 
