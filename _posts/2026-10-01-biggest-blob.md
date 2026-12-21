@@ -5,6 +5,7 @@ date:   2026-10-01
 author: Craig
 tags:   updates
 cover:  "/assets/images/2026-10-01-biggest-blob/beware-the-blob.jpg"
+cover_position: top
 ---
 
 Hi folks! You might remember your 2025 year-end wrap-up stats had a card reporting your "largest connected component", showing you the biggest collection of roads you had completed that were all connected to each other. 

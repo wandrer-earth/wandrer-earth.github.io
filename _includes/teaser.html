@@ -1,5 +1,5 @@
 {% if post.cover %}
-  <img class='cover-image' src="{{ post.cover }}">
+  <img class='cover-image {% if post.cover_position == 'top' %}cover-image-top{% endif %}' src="{{ post.cover }}">
 {% endif %}
 <h4>{{ post.title }}</h4>
 <p class='smallcaps has-text-warm-grey date-author-row'>
